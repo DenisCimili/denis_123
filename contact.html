@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BudgetTracker - Help Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">💰 SmartBudget</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Login</a></li>
+            <li><a href="tracker.html">Current Tracker</a></li>
+            <li><a href="weekly.html">Weekly Analytics</a></li>
+            <li><a href="yearly.html">Historical Trends</a></li>
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="card" style="max-width: 650px;">
+            <img src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?w=900" class="showcase-img" alt="Support Desk">
+            <h2>Connect with Support</h2>
+            <p style="color: #94a3b8; margin-bottom: 2rem;">Encountering bank sync disruptions or data discrepancies? Drop our concierge team a direct message.</p>
+
+            <div class="bank-card" style="margin-bottom: 2rem; border-color: #38bdf8; background: rgba(56, 189, 248, 0.05);">
+                <p style="color: #38bdf8; font-weight: 600;">📞 Emergency Helpline Hotwire</p>
+                <h3 style="font-size: 1.5rem; margin-top: 0.5rem; color:#fff; letter-spacing: 1px;">049 433 468</h3>
+            </div>
+
+            <form onsubmit="alert('Thank you! Your query has been captured.'); return false;">
+                <div class="form-group">
+                    <label>Full Legal Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email ID Address</label>
+                    <input type="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Describe your issue</label>
+                    <input type="text" placeholder="Type message details here..." style="padding-bottom: 3rem;" required>
+                </div>
+                <button type="submit">Submit Inquiry File</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

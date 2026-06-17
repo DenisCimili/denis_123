@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BudgetTracker - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">💰 SmartBudget</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Login</a></li>
+            <li><a href="tracker.html">Current Tracker</a></li>
+            <li><a href="weekly.html">Weekly Analytics</a></li>
+            <li><a href="yearly.html">Historical Trends</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="card" style="max-width: 550px;">
+            <center>
+                <img src="https://images.unsplash.com/photo-1563013544-824ae1d704d3?w=400" alt="Finance" class="bank-logo" style="width:80px; height:80px;">
+            </center>
+            <h2 style="text-align: center;">Welcome Back</h2>
+            
+            <form action="tracker.html">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" placeholder="Enter your username" required>
+                </div>
+                <div class="form-group">
+                    <label>Target Budget Limit ($)</label>
+                    <input type="number" placeholder="How much do you want to budget?" required>
+                </div>
+                
+                <label style="margin-top: 1.5rem;">Select Your Bank Platform</label>
+                <div class="grid-3" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 1.5rem;">
+                    <div class="bank-card">
+                        <img src="https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=150" class="bank-logo" alt="Chase">
+                        <h5>Chase</h5>
+                    </div>
+                    <div class="bank-card">
+                        <img src="data:image/jpeg;base64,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" class="bank-logo" alt="Revolut">
+                        <h5>Revolut</h5>
+                    </div>
+                    <div class="bank-card">
+                        <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=150" class="bank-logo" alt="PayPal">
+                        <h5>PayPal</h5>
+                    </div>
+                </div>
+
+                <button type="submit">Unlock Dashboard &rarr;</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
